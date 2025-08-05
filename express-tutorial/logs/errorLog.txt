@@ -1,0 +1,2 @@
+20250627	18:05:44	ce63c635-d704-4b66-b7c3-1d3a22f8c653	TypeError	fsPromises.readFil is not a function
+20250710	22:15:07	bd03b5c1-446c-41a3-a693-878823e1dd92	ReferenceError	filePaths is not defined

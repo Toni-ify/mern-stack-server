@@ -1,0 +1,20 @@
+{
+  "name": "practice-mern",
+  "version": "1.0.0",
+  "main": "my-server.js",
+  "scripts": {
+    "start": "node my-server",
+    "dev": "nodemon my-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "uuid": "^11.1.0"
+  }
+}
